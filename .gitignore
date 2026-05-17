@@ -1,0 +1,18 @@
+# --- SECRETS: never commit the key ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- The runtime world: prayers, ration, the Scrolls are per-run state ---
+# The Canon (.claude/canon.md) IS tracked — it is doctrine/source.
+# Everything the running world writes is not.
+.claude/prayers/
+.claude/state/
+.claude/scrolls/
