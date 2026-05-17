@@ -61,4 +61,12 @@ Full mental model and setup: see `ONBOARDING.md` and `README.md`.
 ## What this is not (yet)
 
 No Angels, no legal team, no Impact/reset beyond the read-only ledger. Those
-are designed but unbuilt. Roadmap contributions welcome.
+are designed but unbuilt. Want to build on it? Talk to me first — see Terms.
+
+## Terms (read this)
+
+**Source-available, all rights reserved — not open source.** You're welcome
+to clone it, run it privately, and report findings. You may **not**
+redistribute, publish, sell, host as a service, or ship modified versions
+without my written permission. I personally onboard every "god" who builds on
+this — that's deliberate, not bureaucracy. Full terms in `LICENSE`.

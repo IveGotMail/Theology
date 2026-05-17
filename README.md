@@ -81,6 +81,16 @@ correctness is unaffected, only the discount. The Scrolls log a `cache` event
 with `cache_read` / `cache_write` so you can watch caching switch on as the
 Canon grows.
 
+## License — read before you fork
+
+**Source-available, all rights reserved. This is *not* open source.**
+
+You may clone and run it privately to evaluate and test it, and report back.
+You may **not** redistribute it, publish it, sell it, run it as a service, or
+distribute modified versions without the author's prior written permission.
+Building on this work means talking to the author first — by design. See
+`LICENSE`.
+
 ## Open design questions still on the table
 
 - **Casper's "special treatment"** is currently: he alone sees all three
